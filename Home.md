@@ -1,4 +1,4 @@
-Welcome to the Gene-Similarity-Measurement wiki!
+**Welcome to the Gene-Similarity-Measurement wiki!**
 
 This is a web based system that measures the similarity between genes. I originally created this system back in 2009 for my University final year project.
 
